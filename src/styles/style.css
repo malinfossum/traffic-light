@@ -1,0 +1,117 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+:root {
+	color-scheme: dark;
+	--bg: #0b0f14;
+	--panel: #0f1620;
+	--text: #e7edf5;
+	--muted: #98a6b7;
+	--border: rgba(255, 255, 255, 0.08);
+}
+
+html,
+body {
+	height: 100%;
+	margin: 0;
+	font-family:
+		ui-sans-serif,
+		system-ui,
+		-apple-system,
+		Segoe UI,
+		Roboto,
+		Arial;
+	background: var(--bg);
+	color: var(--text);
+}
+
+.app {
+	min-height: 100%;
+	display: grid;
+	justify-items: center;
+	align-content: start;
+	padding: 18px 14px;
+}
+
+.shell {
+	width: min(720px, 100%);
+	display: grid;
+	gap: 10px;
+}
+
+.header {
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	padding-top: 40px;
+}
+.title {
+	margin: 0;
+	font-size: 30px;
+	letter-spacing: 0.2px;
+}
+
+button {
+	margin: 6px 0 0;
+	padding: 10px 14px;
+	border: 1px solid var(--border);
+	border-radius: 10px;
+	background: #1a2330;
+	color: var(--text);
+	font-size: 16px;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #243041;
+}
+
+.card {
+	border: 1px solid var(--border);
+	background: var(--panel);
+	border-radius: 14px;
+	padding: 16px;
+}
+
+.hide {
+	display: none;
+}
+
+.traffic-light {
+	background: #222;
+	padding: 20px;
+	border-radius: 16px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 12px;
+}
+
+.light {
+	width: 80px;
+	height: 80px;
+	border-radius: 50%;
+	background: #444;
+}
+
+.red {
+	background: red;
+}
+
+.yellow {
+	background: orange;
+}
+
+.green {
+	background: green;
+}
+
+.buttons {
+	display: flex;
+	gap: 10px;
+}
